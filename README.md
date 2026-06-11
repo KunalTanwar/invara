@@ -25,9 +25,12 @@ This shifts validation from a _reaction_ to a _guarantee_.
 
 ## 🚧 Status
 
+<div>
 Invara is currently in early development.
 
 The core architecture and API are being designed.
+
+</div>
 
 Nothing here is final.
 
